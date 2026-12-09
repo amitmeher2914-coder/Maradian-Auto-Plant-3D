@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Auto Plant — 3D Assembly Simulation",
+  "description": "Real-time procedural Three.js r128 3D car manufacturing plant simulation with six automated zones, continuous assembly state machine, camera director, and voice/text command HUD.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
